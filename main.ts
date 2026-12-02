@@ -239,7 +239,7 @@ if(f==='DATE'){
 z(3,3);
 const y=TN(a[0]),m=TN(a[1]),d=TN(a[2]);
 if(y<1900||y>9999)E('#NUM!');
-const s=Z(Date.UTC(y,m-1,d)/864e5)+25569;
+const u2=Date.UTC(y,m-1,d)/864e5,s=Z(u2)+25569;
 if(s<61||s>2958465)E('#NUM!');
 return s}
 if(f==='YEAR'||f==='MONTH'||f==='DAY'){
