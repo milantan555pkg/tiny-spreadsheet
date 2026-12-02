@@ -49,7 +49,7 @@ const S=v=>{
 if(typeof v=='string')return v;
 if(v===undefined)return'';
 if(typeof v=='boolean')return v?'TRUE':'FALSE';
-if(typeof v=='number')return String(Number(v.toPrecision(15)));
+if(typeof v=='number'){const t=Number(v.toPrecision(15));return String(t)}
 if(EE(v))return v;
 E('#VALUE!')};
 const B=v=>{
