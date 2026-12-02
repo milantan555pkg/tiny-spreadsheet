@@ -64,7 +64,6 @@ if(u==='FALSE')return false}
 E('#VALUE!')};
 const Y=v=>typeof v=='number'?0:typeof v=='string'?1:2;
 const C=(a,b)=>{
-if(a===undefined&&b===undefined)return 0;
 if(a===undefined)a=typeof b=='number'?0:typeof b=='string'?'':false;
 if(b===undefined)b=typeof a=='number'?0:typeof a=='string'?'':false;
 const x=Y(a),y=Y(b);
